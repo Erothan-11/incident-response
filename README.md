@@ -2,7 +2,7 @@
 
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
+![License](https://img.shields.io/badge/License-GPL_3.0-blue?style=flat-square)
 
 Rapid evidence collection script for Linux incident response. Follows RFC 3227 order of volatility - collects volatile data first, then persistent artifacts. Generates organized evidence directories, automated analysis, timeline and optional SHA-256 integrity hashes.
 
